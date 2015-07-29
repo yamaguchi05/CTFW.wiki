@@ -7,16 +7,18 @@ https://github.com/yamaguchi05/CTFW.git~
 うまいことできないか模索中です。
 
 # vagrant up
+vm起動
 
 # vagrant ssh
+vmに接続するための情報を表示
 
 # poderosa で指定されたものにログイン
+localhost：{vagrant sshで表示されたポート番号}
 ID：vagrant
 PASS：vagrant
 
 # sudo chef-solo -c /vagrant/solo.rb -j /vagrant/nodes/ctfw.json
-
-# レシピにそってインストール！！
+レシピの中で未構築のものだけインストールされます。
 
 
 
