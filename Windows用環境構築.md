@@ -19,7 +19,7 @@ vmに接続するための情報を表示
 
 # VMにログインする
 windowsでsshが使える環境ならvagrant sshのコマンドでログインできます。（cygwin等  
-ターミナルソフトでログインする方は以下
+ターミナルソフトでログインする方は以下  
 `host：192.168.33.10`  
 `port：ssh-configで出力されたportを入力`  
 `user：vagrant`  
