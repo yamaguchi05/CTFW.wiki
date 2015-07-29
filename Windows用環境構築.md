@@ -11,6 +11,8 @@ https://github.com/yamaguchi05/CTFW.git~
 # vagrant ssh
 
 # poderosa で指定されたものにログイン
+ID：vagrant
+PASS：vagrant
 
 # sudo chef-solo -c /vagrant/solo.rb -j /vagrant/nodes/ctfw.json
 
