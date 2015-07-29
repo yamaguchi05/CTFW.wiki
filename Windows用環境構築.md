@@ -12,9 +12,7 @@ https://github.com/yamaguchi05/CTFW.git~
 
 # poderosa で指定されたものにログイン
 
-# cd /vagrant/
-
-# sudo chef-solo -c solo.rb -j nodes/ctfw.json
+# sudo chef-solo -c /vagrant/solo.rb -j /vagrant/nodes/ctfw.json
 
 # レシピにそってインストール！！
 
