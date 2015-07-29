@@ -5,6 +5,6 @@ Welcome to the CTFW wiki!
 使用していたVMが見えなくなる場合があります。
 その場合はC:\Users\{ユーザー名}\VirtualBox VMsフォルダ内の.vboxをダブルクリックすれば見えるようになります。
 
-1. [[Windows用環境構築]]
-2. [[Mac用環境構築]]
-3. 
+1. [[Mac用環境構築]]
+2. [[Windows用環境構築]]
+3. [[環境情報]]
