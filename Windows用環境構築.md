@@ -8,7 +8,7 @@ https://github.com/yamaguchi05/CTFW.git
 ※最初は仮想マシンのひな型をDLするので時間がかかります。  
 以降新しいマシンを建ててもひな型として登録されているのですぐに構築できます。  
 ※常駐者、AW社内の方は「chef/centos-7.0」を以下の文字列に書き換えると、chef入りのVMが落とせます。  
-常駐者：  
+常駐者：//PC64027-7010  
 AW社内：//N_MARUYAMA-PC/share/package.box  
 
 # vagrant up
