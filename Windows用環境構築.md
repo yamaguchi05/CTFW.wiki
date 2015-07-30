@@ -26,11 +26,11 @@ windowsでsshが使える環境ならvagrant sshのコマンドでログイン�
 `pass：vagrant`  
 
 # chefをインストール
-sudo rpm -ivh https://opscode-omnibus-packages.s3.amazonaws.com/el/7/x86_64/chefdk-0.6.2-1.el7.x86_64.rpm  
+`sudo rpm -ivh https://opscode-omnibus-packages.s3.amazonaws.com/el/7/x86_64/chefdk-0.6.2-1.el7.x86_64.rpm`  
 少し時間がかかります。
 
 # chefで環境を構築
-sudo chef-solo -c /vagrant/solo.rb -j /vagrant/nodes/ctfw.json  
+`sudo chef-solo -c /vagrant/solo.rb -j /vagrant/nodes/ctfw.json`  
 レシピの中で未構築のものだけインストールされます。
 
 
